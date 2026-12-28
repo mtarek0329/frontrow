@@ -1,4 +1,4 @@
-# Cinema Management
+# FrontRow
 
 A cinema booking system with a Laravel REST API and a Vue 3 interface. University team project.
 
